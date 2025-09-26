@@ -1,0 +1,14 @@
+{
+  "2025-09-18": {
+    "collisions": 0,
+    "duplicate_records": 0,
+    "extracted_records": 721,
+    "jsonl_files": 119
+  },
+  "2025-09-24": {
+    "collisions": 0,
+    "duplicate_records": 0,
+    "extracted_records": 369,
+    "jsonl_files": 155
+  }
+}

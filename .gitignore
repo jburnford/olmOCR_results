@@ -1,0 +1,11 @@
+# Raw JSONL drops (we only commit extracted JSON files)
+*.jsonl
+
+# Python cache artefacts
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
