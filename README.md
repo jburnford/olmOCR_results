@@ -1,8 +1,10 @@
 # olmOCR Archive
 
-This repository tracks the raw and post-processed outputs from the Open Library
-Magazine OCR (olmOCR) runs we are using to support the India Office / Colonial
-Office chunking project.
+This repository tracks the raw and post-processed outputs produced by the
+**Open Language Model OCR (olmOCR)** pipeline released by the AllenAI team
+(see <https://github.com/allenai/olmocr>). We are curating the runs that feed
+the India Office / Colonial Office chunking project so downstream researchers
+can inspect the full OCR payloads alongside our chunking artefacts.
 
 ## Layout
 
